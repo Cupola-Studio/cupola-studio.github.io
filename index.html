@@ -108,6 +108,9 @@ figcaption { color:var(--muted); font-size:14px; margin-top:10px; text-align:cen
 @media (prefers-reduced-motion: reduce) { .faq summary::after { transition:none; } }
 .cols { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:56px; }
 .policy { border-left:2px solid var(--ice); padding-left:20px; }
+#credits ul.text { max-width:none; columns:2; column-gap:56px; }
+#credits ul.text li { break-inside:avoid; margin:0 0 10px; }
+#credits p.text { max-width:none; }
 footer { color:var(--muted); font-size:14px; padding:28px 0 64px; border-top:1px solid var(--hull-dim); }
 
 @media (max-width:900px) {
@@ -116,6 +119,7 @@ footer { color:var(--muted); font-size:14px; padding:28px 0 64px; border-top:1px
   .shots { grid-template-columns:repeat(2,minmax(0,1fr)); }
   .readout { grid-template-columns:1fr; border-radius:28px; padding:8px 24px; }
   .readout div { padding:18px 0; }
+  #credits ul.text { columns:1; }
   .readout div + div { border-left:0; border-top:1px solid var(--hull-dim); }
 }
 @media (max-width:520px) {
@@ -280,7 +284,7 @@ footer { color:var(--muted); font-size:14px; padding:28px 0 64px; border-top:1px
     <li>Earth at night: NASA Earth Observatory / Joshua Stevens, Suomi NPP VIIRS (Black Marble 2016).</li>
     <li>Planet textures: <a href="https://www.solarsystemscope.com/textures/">Solar System Scope</a>, licensed under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</li>
     <li>Pluto: NASA/JHUAPL/SwRI.</li>
-    <li>Cupola photos: NASA (ISS036-E-007470 and ISS036-E-005944, June 2013).</li>
+    <li>Cupola photos: NASA (<span style="white-space:nowrap">ISS036-E-007470</span> and <span style="white-space:nowrap">ISS036-E-005944</span>, June 2013).</li>
     <li>Orbital elements: NASA JPL (approximate positions of the major planets).</li>
     <li>Fonts: Michroma by The Michroma Project Authors, and Instrument Sans by The Instrument Sans Project Authors, both under the <a href="https://openfontlicense.org">SIL Open Font Licence 1.1</a>.</li>
   </ul>
